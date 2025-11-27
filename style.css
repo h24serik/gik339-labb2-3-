@@ -1,0 +1,26 @@
+body {
+    background: #edc79b;
+    font-family: "Georgia";
+    font-size: 22px;
+    text-align: center;
+}
+
+div {
+    background-color: #ffeddf;
+    border-radius: 5px;
+    font-size: 14px;
+    border: 2px solid;
+    margin: 3rem;
+    padding: 1rem;
+    place-content: center;
+    text-align: center;
+}
+
+.checkbox {
+    margin-right: 9.5rem;
+    text-align: left;
+}
+
+button {
+    margin-right: 2rem;
+}
